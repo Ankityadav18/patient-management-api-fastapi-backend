@@ -1,0 +1,13 @@
+# Virtual Environment
+myenv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# VS Code Settings
+.vscode/
+
+# Windows
+Thumbs.db
+

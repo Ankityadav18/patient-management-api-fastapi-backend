@@ -1,0 +1,51 @@
+{
+  "patients": [
+    {
+      "id": 1,
+      "name": "Amira",
+      "city": "Azamgarh",
+      "age": 18,
+      "gender": "female",
+      "height": 1.5,
+      "weight": 52.0
+    },
+    {
+      "id": 2,
+      "name": "string",
+      "city": "string",
+      "age": 1,
+      "gender": "male",
+      "height": 1.91,
+      "weight": 68.0
+    },
+    {
+      "id": 3,
+      "name": "Heer",
+      "city": "noida",
+      "age": 18,
+      "gender": "male",
+      "height": 1.61,
+      "weight": 80.0,
+      "bmi": 30.86,
+      "verdict": "Obese"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Patel",
+      "city": "Ahmedabad",
+      "age": 25,
+      "gender": "Female",
+      "height": 1.68,
+      "weight": 49.0
+    },
+    {
+      "id": 5,
+      "name": "Arjun Singh",
+      "city": "Bengaluru",
+      "age": 37,
+      "gender": "Male",
+      "height": 1.8,
+      "weight": 84.0
+    }
+  ]
+}

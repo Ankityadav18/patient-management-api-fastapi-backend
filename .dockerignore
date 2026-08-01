@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+myenv/
+venv/
+.git/
+.gitignore
+screenshot/
+README.md
+.DS_Store

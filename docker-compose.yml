@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    container_name: patient-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./patients.json:/app/patients.json
+
+    restart: unless-stopped  
